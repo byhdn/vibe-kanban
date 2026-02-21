@@ -46,6 +46,10 @@ npx vibe-kanban
 
 Please head to the [website](https://vibekanban.com/docs) for the latest documentation and user guides.
 
+### Fork Codex (ChatGPT Plus/Pro)
+
+For a French quickstart to fork this project and run it with OpenAI Codex authenticated via a ChatGPT Plus/Pro account, see [`FORK_CODEX_FR.md`](FORK_CODEX_FR.md).
+
 ## Self-Hosting
 
 Want to host your own Vibe Kanban Cloud instance? See our [self-hosting guide](https://vibekanban.com/docs/self-hosting).
